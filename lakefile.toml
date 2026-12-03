@@ -1,0 +1,16 @@
+name = "approximate-duality-lean"
+defaultTargets = ["Verify"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "PFR"
+git = "https://github.com/teorth/pfr"
+rev = "d22ce56dc815e4bc08c9577b2d77571ee218d46d"
+
+[[lean_lib]]
+name = "Verify"
+globs = ["Verify.+"]
